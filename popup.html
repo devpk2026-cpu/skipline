@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style>
+  :root { --bg:#f5f8fc; --ink:#14263d; --mute:#566a85; --accent:#1f3a5f; color-scheme: light dark; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14263d; --ink:#f5f8fc; --mute:#a9bbd3; --accent:#ffd166; } }
+  body { width: 260px; margin: 0; padding: 18px; background: var(--bg); color: var(--ink); font: 14px "Segoe UI", system-ui, sans-serif; }
+  h1 { font-size: 17px; margin: 0 0 14px; }
+  #count { font-size: 44px; font-weight: 700; color: var(--accent); line-height: 1; }
+  p { margin: 4px 0 16px; color: var(--mute); }
+  label { display: flex; justify-content: space-between; padding: 8px 0; cursor: pointer; }
+  input { width: 18px; height: 18px; accent-color: var(--accent); }
+</style>
+<h1>Skipline</h1>
+<div id="count">0</div>
+<p>ads skipped</p>
+<label>Skip ads automatically <input type="checkbox" id="enabled"></label>
+<label>Show debug logs <input type="checkbox" id="debug"></label>
+<script src="popup.js"></script>
+</html>
